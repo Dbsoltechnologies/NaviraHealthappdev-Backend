@@ -1,0 +1,16 @@
+{
+  "name": "navirahealth-backend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Django backend for NaviraHealth HIS, launched via npm scripts.",
+  "scripts": {
+    "dev": ".venv\\Scripts\\python manage.py runserver",
+    "start": ".venv\\Scripts\\python manage.py runserver 0.0.0.0:8000",
+    "prod": ".venv\\Scripts\\waitress-serve --listen=127.0.0.1:8000 config.wsgi:application",
+    "collectstatic": ".venv\\Scripts\\python manage.py collectstatic --noinput",
+    "migrate": ".venv\\Scripts\\python manage.py migrate",
+    "makemigrations": ".venv\\Scripts\\python manage.py makemigrations",
+    "check": ".venv\\Scripts\\python manage.py check",
+    "test": ".venv\\Scripts\\python manage.py test"
+  }
+}
